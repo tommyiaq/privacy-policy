@@ -1,0 +1,61 @@
+{
+  "_commento": [
+    "Specie mostrate sulla mappa di Mappa Funghi Toscana.",
+    "L'app rilegge questo file a ogni avvio: modificare, aggiungere o",
+    "rimuovere una specie qui ha effetto senza pubblicare una nuova versione.",
+    "",
+    "CAMPI",
+    "  id                stabile, minuscolo, senza spazi.",
+    "  icona             URL dell'immagine del segnaposto (cartella",
+    "                    assets/icone/ di questo repo). Se manca o non si",
+    "                    scarica, l'app usa l'icona interna per 'porcini' e",
+    "                    'giallarelle', altrimenti un segnaposto del colore",
+    "                    indicato. PNG quadrato con sfondo trasparente.",
+    "  nome              etichetta mostrata nel selettore e nel popup.",
+    "  attiva            false la nasconde senza perderne la taratura.",
+    "  colore            #RRGGBB, usato per l'alone e per il segnaposto.",
+    "  pioggiaMinimaMm   pioggia cumulata nella finestra, oltre la quale la",
+    "                    stazione viene mostrata.",
+    "  giorniAttesaMin   finestra base fra la pioggia e la buttata, in giorni.",
+    "  giorniAttesaMax   Il caldo dopo la pioggia la accorcia (max 4 giorni).",
+    "  tempMinC          intervallo di temperatura per la fruttificazione,",
+    "  tempMaxC          confrontato con la media delle medie giornaliere",
+    "                    durante l'incubazione.",
+    "",
+    "ORDINE: conta. Dove piu' specie escono sulla stessa stazione, i",
+    "segnaposto vengono impilati nell'ordine di questo file: la prima e'",
+    "disegnata piu' grande e dietro, le successive piu' piccole e davanti.",
+    "Per cambiare la sovrapposizione basta riordinare le voci qui.",
+    "",
+    "ATTENZIONE: se questo file non e' valido l'app usa i valori di default",
+    "interni e continua a funzionare. Un errore qui non rompe la mappa, ma le",
+    "modifiche vengono ignorate in silenzio: controllare che sia JSON valido."
+  ],
+  "versione": 1,
+  "specie": [
+    {
+      "id": "porcini",
+      "nome": "Porcini",
+      "attiva": true,
+      "colore": "#C62828",
+      "icona": "https://raw.githubusercontent.com/tommyiaq/privacy-policy/main/assets/icone/porcino.png",
+      "pioggiaMinimaMm": 50,
+      "giorniAttesaMin": 12,
+      "giorniAttesaMax": 17,
+      "tempMinC": 10,
+      "tempMaxC": 26
+    },
+    {
+      "id": "giallarelle",
+      "nome": "Giallarelle",
+      "attiva": true,
+      "colore": "#1565C0",
+      "icona": "https://raw.githubusercontent.com/tommyiaq/privacy-policy/main/assets/icone/giallarella.png",
+      "pioggiaMinimaMm": 30,
+      "giorniAttesaMin": 8,
+      "giorniAttesaMax": 12,
+      "tempMinC": 2,
+      "tempMaxC": 20
+    }
+  ]
+}
