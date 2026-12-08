@@ -46,6 +46,30 @@
       "tempMaxC": 26
     },
     {
+      "id": "ovuli",
+      "nome": "Ovuli",
+      "attiva": true,
+      "colore": "#EF6C00",
+      "icona": "https://raw.githubusercontent.com/tommyiaq/privacy-policy/main/assets/icone/ovulo.png",
+      "pioggiaMinimaMm": 50,
+      "giorniAttesaMin": 17,
+      "giorniAttesaMax": 22,
+      "tempMinC": 12,
+      "tempMaxC": 26
+    },
+    {
+      "id": "lardaioli",
+      "nome": "Lardaioli",
+      "attiva": true,
+      "colore": "#6D4C41",
+      "icona": "https://raw.githubusercontent.com/tommyiaq/privacy-policy/main/assets/icone/lardaiolo.png",
+      "pioggiaMinimaMm": 50,
+      "giorniAttesaMin": 10,
+      "giorniAttesaMax": 15,
+      "tempMinC": 2,
+      "tempMaxC": 16
+    },
+    {
       "id": "giallarelle",
       "nome": "Giallarelle",
       "attiva": true,
@@ -56,6 +80,18 @@
       "giorniAttesaMax": 12,
       "tempMinC": 2,
       "tempMaxC": 20
+    },
+    {
+      "id": "trombette",
+      "nome": "Trombette",
+      "attiva": true,
+      "colore": "#37474F",
+      "icona": "https://raw.githubusercontent.com/tommyiaq/privacy-policy/main/assets/icone/trombetta.png",
+      "pioggiaMinimaMm": 50,
+      "giorniAttesaMin": 10,
+      "giorniAttesaMax": 15,
+      "tempMinC": 2,
+      "tempMaxC": 18
     }
   ]
 }
