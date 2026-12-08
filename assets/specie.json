@@ -85,7 +85,7 @@
       "id": "trombette",
       "nome": "Trombette",
       "attiva": true,
-      "colore": "#37474F",
+      "colore": "#6A1B9A",
       "icona": "https://raw.githubusercontent.com/tommyiaq/privacy-policy/main/assets/icone/trombetta.png",
       "pioggiaMinimaMm": 50,
       "giorniAttesaMin": 10,
